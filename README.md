@@ -1,0 +1,43 @@
+# 📚 FlashLearn – Flashcard Quiz App
+
+## 📌 About the Project
+FlashLearn is a web-based flashcard learning application developed using HTML, CSS, and JavaScript. It helps users improve their knowledge through interactive flashcards and quizzes.
+
+## ✨ Features
+- Interactive flashcards with questions and answers.
+- Add new flashcards.
+- Edit and delete existing flashcards.
+- Filter flashcards by category.
+- User-friendly and responsive interface.
+- Save flashcards using browser Local Storage.
+- Quiz mode and score tracking (when implemented).
+
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- Local Storage
+
+## 📂 Project Structure
+```text
+Flashcard-Quiz-App/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## 🚀 How to Run
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Start learning with FlashLearn!
+
+## 🎯 Project Objective
+To develop an interactive learning platform that makes studying easier and more engaging through digital flashcards.
+
+## 👩‍💻 Developed By
+Shamitha Prabhu
+
+## 📜 Internship
+CodeAlpha Internship Project
