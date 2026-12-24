@@ -62,7 +62,7 @@ CodeAlpha Internship Project
 ### 4. My Progress
 *Displays learning progress and quiz performance to help users monitor their learning activities.*
 
-![My Progress](screenshots/my-progress.png)
+![My Progress](screenshots/my-progess.png)
 
 ### 5. My Cards
 *Allows users to create, manage, edit, and delete their own flashcards.*
